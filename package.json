@@ -4,11 +4,13 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/dev.mjs",
+    "prebuild": "node scripts/real-keys.mjs || echo 'real-keys: 새로 만들지 못해 기존 목록을 써요'",
     "build": "tsc -b && vite build",
     "db:init": "node scripts/db-init.mjs",
     "check": "node ../_tools/check.mjs ."
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
     "hono": "^4.10.2",
     "lucide-react": "^0.545.0",
     "react": "^19.1.0",
@@ -17,6 +19,7 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261006.1",
+    "@rdkit/rdkit": "^2026.9.3",
     "@tailwindcss/vite": "^4.1.13",
     "@types/react": "^19.1.12",
     "@types/react-dom": "^19.1.9",

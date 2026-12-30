@@ -1,1 +1,4 @@
-{ "data": { "tables": [] }, "secrets": ["ADMIN_TOKEN"] }
+{
+  "data": { "tables": ["bug_report", "virtual_substance"] },
+  "secrets": ["DEV_MODE_PASSWORD"]
+}
